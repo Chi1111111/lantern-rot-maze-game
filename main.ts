@@ -1,4 +1,4 @@
-// Lantern Rot — entry program.
+// Lantern Rot — entry program (maze game for make.fun).
 //
 // The game itself is the static site in game/ (game/index.html, no
 // library and no network request, so a desktop browser loads it
